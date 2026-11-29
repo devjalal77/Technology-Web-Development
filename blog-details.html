@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-bs-theme="light">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="description" content="Blog Details - Shieldra Cyber Security & IT Solutions HTML Template">
+    <meta name="keywords" content="cyber security, IT solutions, network security, cloud security, penetration testing, SOC, managed IT">
+    <meta name="author" content="Shieldra">
+    <title>Technology Web Development</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+
+    <!-- Vendor CSS -->
+    <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css" id="bootstrap-css">
+
+    <!-- Template CSS: SVG icon set + main styles -->
+    <link rel="stylesheet" href="assets/css/icons.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- Theme & Direction init (must stay in head to avoid flicker) -->
+    <script src="assets/js/theme-init.js"></script>
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div class="preloader"><img class="shield" src="assets/images/logo/logo-mark.svg" alt="Loading" width="64" height="64"></div>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay">
+        <button class="search-close" aria-label="Close search"><i class="ci ci-x" aria-hidden="true"></i></button>
+        <form action="https://html.themiverse.com/shieldra-demo/blog.html" role="search">
+            <input type="search" name="s" placeholder="Search here..." aria-label="Search">
+            <button type="submit" class="search-submit" aria-label="Submit search"><i class="ci ci-search" aria-hidden="true"></i></button>
+        </form>
+    </div>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <ul class="top-info">
+                        <li><i class="ci ci-mail" aria-hidden="true"></i><a href="mailto:support@example.com">support@example.com</a></li>
+                        <li><i class="ci ci-phone" aria-hidden="true"></i><a href="tel:+10000000000">+1 (000) 000-0000</a></li>
+                        <li><i class="ci ci-clock" aria-hidden="true"></i>24/7 Security Operations Center</li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <div class="top-social">
+                        <a href="#" aria-label="Facebook"><i class="ci ci-facebook" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="X"><i class="ci ci-x" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="ci ci-linkedin" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="ci ci-github" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header-area">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="index.html"><img class="brand-mark" src="assets/images/logo/logo-mark.svg" alt="" width="42" height="42"><span class="brand-name">Shield<span>ra</span></span></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <i class="ci ci-menu" aria-hidden="true"></i>
+                </button>
+               <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link" href="index-2.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                        <li class="nav-item"><a class="nav-link" href="service-details.html">Services</a></li>
+                        <li class="nav-item"><a class="nav-link" href="blog-details.html">Blog</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+                        <!-- <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" data-bs-display="static" aria-expanded="false">Services</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="services.html">All Services</a></li>
+                                <li><a class="dropdown-item" href="service-details.html">Service Details</a></li>
+                                <li><a class="dropdown-item" href="pricing.html">Pricing Plans</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><h6 class="dropdown-header">Case Studies</h6></li>
+                                <li><a class="dropdown-item" href="projects.html">Case Studies</a></li>
+                                <li><a class="dropdown-item" href="project-details.html">Case Study Details</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" data-bs-display="static" aria-expanded="false">Pages</a>
+                            <div class="dropdown-menu dropdown-menu-2col">
+                                <div class="dm-col">
+                                    <h6 class="dropdown-header">Blog</h6>
+                                    <a class="dropdown-item" href="blog.html">Blog Grid</a>
+                                    <a class="dropdown-item" href="blog-details.html">Blog Details</a>
+                                    <h6 class="dropdown-header">Utility</h6>
+                                    <a class="dropdown-item" href="coming-soon.html">Coming Soon</a>
+                                    <a class="dropdown-item" href="404.html">404 Error</a>
+                                </div>
+                                <div class="dm-col">
+                                    <h6 class="dropdown-header">Authentication</h6>
+                                    <a class="dropdown-item" href="login.html">Login</a>
+                                    <a class="dropdown-item" href="register.html">Register</a>
+                                    <a class="dropdown-item" href="forgot-password.html">Forgot Password</a>
+                                    <a class="dropdown-item" href="reset-password.html">Reset Password</a>
+                                    <a class="dropdown-item" href="two-factor.html">Two-Factor Auth</a>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+ -->                    </ul>
+                    <div class="header-actions">
+                        <button class="theme-toggle" aria-label="Switch to dark mode"><i class="ci ci-moon" aria-hidden="true"></i></button>
+                        <button class="search-toggle" aria-label="Open search"><i class="ci ci-search" aria-hidden="true"></i></button>
+                        <a href="contact.html" class="btn-sd btn-sd-primary header-cta">Free Audit <i class="ci ci-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+    <!-- Page Banner -->
+    <section class="page-banner cyber-grid">
+        <div class="container">
+            <span class="badge-sd reveal"><span class="dot"></span>Shieldra</span>
+            <h1 class="mt-3 reveal delay-1">Blog Details</h1>
+            <nav aria-label="breadcrumb" class="reveal delay-2">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item"><a href="blog.html">Blog</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Blog Details</li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-8">
+                    <article class="blog-details-content">
+                        <figure class="media-cover"><img src="assets/images/blog/blog-1.jpg" alt="Zero trust security" width="1200" height="800"></figure>
+                        <div class="blog-meta"><span><i class="ci ci-user" aria-hidden="true"></i>Admin</span><span><i class="ci ci-calendar" aria-hidden="true"></i>Oct 01, 2026</span><span><i class="ci ci-messages-square" aria-hidden="true"></i>3 Comments</span></div>
+                        <h2 class="mt-2">10 Zero Trust Myths Your Team Still Believes</h2>
+                        <p>Zero trust has become one of the most talked-about frameworks in cyber security, but it is also one of the most misunderstood. Many organisations believe it is a single product they can buy, or that it is only relevant for large enterprises. Neither is true.</p>
+                        <p>At its core, zero trust is a strategy: never trust implicitly, always verify explicitly, and assume breach. It applies to users, devices, workloads and data flows across every environment.</p>
+                        <blockquote>Security is not a product, but a process. Zero trust turns that process into a measurable architecture.<cite>- Sara Reyes, Chief Security Officer</cite></blockquote>
+                        <h3>Myth #1: Zero Trust Means Buying New Tools</h3>
+                        <p>Most organisations already own many of the building blocks: identity providers, endpoint agents and firewalls. The work is in connecting them with consistent policy.</p>
+                        <pre class="code-block"><code># Example: deny-by-default network policy
+policy:
+  default: deny
+  allow:
+    - from: finance-app
+      to: core-db
+      port: 5432
+      require: [mfa, compliant-device]</code></pre>
+                        <h3>Key Takeaways</h3>
+                        <ul class="check-list">
+                            <li>Start with identity: strong MFA everywhere</li>
+                            <li>Map your critical data flows before segmenting</li>
+                            <li>Measure progress with clear maturity metrics</li>
+                        </ul>
+                        <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mt-4 pt-4 border-top">
+                            <div class="tag-cloud"><a href="blog.html">Zero Trust</a><a href="blog.html">Security</a></div>
+                            <ul class="social-links m-0"><li><a href="#" aria-label="Share on Facebook"><i class="ci ci-facebook" aria-hidden="true"></i></a></li><li><a href="#" aria-label="Share on X"><i class="ci ci-x" aria-hidden="true"></i></a></li><li><a href="#" aria-label="Share on LinkedIn"><i class="ci ci-linkedin" aria-hidden="true"></i></a></li></ul>
+                        </div>
+                        <div class="author-box">
+                            <div class="team-card p-0 border-0 bg-transparent"><div class="avatar av-2 m-0">SR</div></div>
+                            <div><h4 class="mb-1 h5">Sara Reyes</h4><span class="role text-primary-sd fw-semibold">Chief Security Officer</span><p class="mt-2 mb-0">Sara has 18 years of experience leading security programmes for financial and healthcare organisations.</p></div>
+                        </div>
+                        <h3>3 Comments</h3>
+                        <div class="comment-item"><div class="ava av-1">MJ</div><div><h4 class="mb-0 h6">Michael Johnson</h4><small>Oct 02, 2026</small><p class="mt-2 mb-1">Great breakdown. Myth #1 is the one I hear the most from leadership.</p><a href="#commentForm" class="fw-semibold">Reply</a></div></div>
+                        <div class="comment-item reply"><div class="ava av-2">SR</div><div><h4 class="mb-0 h6">Sara Reyes</h4><small>Oct 02, 2026</small><p class="mt-2 mb-1">Thanks Michael! Framing it as a strategy usually helps those conversations.</p><a href="#commentForm" class="fw-semibold">Reply</a></div></div>
+                        <div class="comment-item"><div class="ava av-3">RK</div><div><h4 class="mb-0 h6">Rahul Kapoor</h4><small>Oct 03, 2026</small><p class="mt-2 mb-1">Would love a follow-up on measuring zero trust maturity.</p><a href="#commentForm" class="fw-semibold">Reply</a></div></div>
+                        <h3 id="commentForm">Leave a Comment</h3>
+                        <form class="needs-validation" novalidate data-success="Thanks! Your comment is awaiting moderation.">
+                            <div class="row g-3">
+                                <div class="col-md-6"><input type="text" class="form-control" placeholder="Your Name *" aria-label="Name" required></div>
+                                <div class="col-md-6"><input type="email" class="form-control" placeholder="Your Email *" aria-label="Email" required></div>
+                                <div class="col-12"><textarea class="form-control" rows="5" placeholder="Your Comment *" aria-label="Comment" required></textarea></div>
+                                <div class="col-12"><button type="submit" class="btn-sd btn-sd-primary">Post Comment <i class="ci ci-send" aria-hidden="true"></i></button><div class="form-feedback"></div></div>
+                            </div>
+                        </form>
+                    </article>
+                </div>
+                <div class="col-lg-4">
+                    <aside>
+                        <div class="sidebar-widget"><h4 class="h5">Search</h4><form class="sidebar-search" action="https://html.themiverse.com/shieldra-demo/blog.html" role="search"><input type="search" name="s" class="form-control" placeholder="Search..." aria-label="Search"><button type="submit" aria-label="Search"><i class="ci ci-search" aria-hidden="true"></i></button></form></div>
+                        <div class="sidebar-widget"><h4 class="h5">Categories</h4><ul class="cat-list"><li><a href="blog.html">Security <span>(12)</span></a></li><li><a href="blog.html">Threats <span>(8)</span></a></li><li><a href="blog.html">Cloud <span>(10)</span></a></li><li><a href="blog.html">Awareness <span>(6)</span></a></li><li><a href="blog.html">Compliance <span>(5)</span></a></li></ul></div>
+                        <div class="sidebar-widget"><h4 class="h5">Recent Posts</h4><div class="recent-post"><a href="blog-details.html" class="rp-thumb"><img src="assets/images/blog/blog-1.jpg" alt="" width="1200" height="800" loading="lazy"></a><div><h5 class="h6"><a href="blog-details.html">10 Zero Trust Myths Your Team Still Believes</a></h5><span>Oct 01, 2026</span></div></div><div class="recent-post"><a href="blog-details.html" class="rp-thumb"><img src="assets/images/blog/blog-2.jpg" alt="" width="1200" height="800" loading="lazy"></a><div><h5 class="h6"><a href="blog-details.html">Inside a Modern Ransomware Attack Chain</a></h5><span>Sep 24, 2026</span></div></div><div class="recent-post"><a href="blog-details.html" class="rp-thumb"><img src="assets/images/blog/blog-3.jpg" alt="" width="1200" height="800" loading="lazy"></a><div><h5 class="h6"><a href="blog-details.html">Hardening Kubernetes Clusters in Production</a></h5><span>Sep 18, 2026</span></div></div></div>
+                        <div class="sidebar-widget"><h4 class="h5">Tags</h4><div class="tag-cloud"><a href="blog.html">Ransomware</a><a href="blog.html">Zero Trust</a><a href="blog.html">SOC</a><a href="blog.html">Cloud</a><a href="blog.html">Phishing</a><a href="blog.html">MFA</a><a href="blog.html">Pen Test</a><a href="blog.html">GDPR</a></div></div>
+                    </aside>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-area">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-4 col-md-6">
+                    <a class="navbar-brand" href="index.html"><img class="brand-mark" src="assets/images/logo/logo-mark.svg" alt="" width="42" height="42"><span class="brand-name">Shield<span>ra</span></span></a>
+                    <p>Enterprise-grade cyber security and managed IT services. We protect your data, people and infrastructure around the clock.</p>
+                    <ul class="footer-social">
+                        <li><a href="#" aria-label="Facebook"><i class="ci ci-facebook" aria-hidden="true"></i></a></li>
+                        <li><a href="#" aria-label="X"><i class="ci ci-x" aria-hidden="true"></i></a></li>
+                        <li><a href="#" aria-label="LinkedIn"><i class="ci ci-linkedin" aria-hidden="true"></i></a></li>
+                        <li><a href="#" aria-label="YouTube"><i class="ci ci-youtube" aria-hidden="true"></i></a></li>
+                        <li><a href="#" aria-label="GitHub"><i class="ci ci-github" aria-hidden="true"></i></a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h4 class="h5">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="team.html">Our Team</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="blog.html">News &amp; Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="h5">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="service-details.html">Penetration Testing</a></li>
+                        <li><a href="service-details.html">Managed SOC / SIEM</a></li>
+                        <li><a href="service-details.html">Cloud Security</a></li>
+                        <li><a href="service-details.html">Network Protection</a></li>
+                        <li><a href="service-details.html">Incident Response</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="h5">Get In Touch</h4>
+                    <ul class="footer-contact">
+                        <li><i class="ci ci-map-pin" aria-hidden="true"></i><span>123 Secure Avenue, Suite 400<br>Your City, Country</span></li>
+                        <li><i class="ci ci-phone" aria-hidden="true"></i><a href="tel:+10000000000">+1 (000) 000-0000</a></li>
+                        <li><i class="ci ci-mail" aria-hidden="true"></i><a href="mailto:support@example.com">support@example.com</a></li>
+                    </ul>
+                    <form class="newsletter-form needs-validation mt-3" novalidate data-success="Subscribed! Watch your inbox.">
+                        <input type="email" placeholder="Your email" aria-label="Email" required>
+                        <button type="submit" class="btn-sd btn-sd-primary" aria-label="Subscribe"><i class="ci ci-send" aria-hidden="true"></i></button>
+                    </form>
+                    <div class="form-feedback"></div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">&copy; <span class="current-year">2026</span> Shieldra. All Rights Reserved.</div>
+                    <div class="col-lg-6">
+                        <div class="bottom-links">
+                            <a href="#">Privacy Policy</a><a href="#">Terms of Service</a><a href="faq.html">Support</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Style Switcher (demo: Light/Dark & LTR/RTL). Remove this block if not needed. -->
+    <div class="style-switcher">
+        <div class="switcher-panel">
+            <h5 class="h6">Color Mode</h5>
+            <div class="switcher-group">
+                <button type="button" data-set-theme="light"><i class="ci ci-sun" aria-hidden="true"></i> Light</button>
+                <button type="button" data-set-theme="dark"><i class="ci ci-moon" aria-hidden="true"></i> Dark</button>
+            </div>
+            <h5 class="h6">Direction</h5>
+            <div class="switcher-group">
+                <button type="button" data-set-dir="ltr">LTR</button>
+                <button type="button" data-set-dir="rtl">RTL</button>
+            </div>
+        </div>
+        <button type="button" class="switcher-toggle" aria-label="Open style switcher" aria-expanded="false"><i class="ci ci-settings" aria-hidden="true"></i></button>
+    </div>
+
+    <!-- Back To Top -->
+    <button class="back-to-top" aria-label="Back to top"><i class="ci ci-arrow-up" aria-hidden="true"></i></button>
+
+    <!-- Vendor JS -->
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <!-- Template Main JS -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+
+</html>

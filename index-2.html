@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-bs-theme="light">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="description" content="Home IT Solutions - Shieldra Cyber Security & IT Solutions HTML Template">
+    <meta name="keywords" content="cyber security, IT solutions, network security, cloud security, penetration testing, SOC, managed IT">
+    <meta name="author" content="Shieldra">
+    <title>Technology Web Development</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+
+    <!-- Vendor CSS -->
+    <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css" id="bootstrap-css">
+
+    <!-- Template CSS: SVG icon set + main styles -->
+    <link rel="stylesheet" href="assets/css/icons.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- Theme & Direction init (must stay in head to avoid flicker) -->
+    <script src="assets/js/theme-init.js"></script>
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div class="preloader"><img class="shield" src="assets/images/logo/logo-mark.svg" alt="Loading" width="64" height="64"></div>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay">
+        <button class="search-close" aria-label="Close search"><i class="ci ci-x" aria-hidden="true"></i></button>
+        <form action="https://html.themiverse.com/shieldra-demo/blog.html" role="search">
+            <input type="search" name="s" placeholder="Search here..." aria-label="Search">
+            <button type="submit" class="search-submit" aria-label="Submit search"><i class="ci ci-search" aria-hidden="true"></i></button>
+        </form>
+    </div>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <ul class="top-info">
+                        <li><i class="ci ci-mail" aria-hidden="true"></i><a href="mailto:support@example.com">support@example.com</a></li>
+                        <li><i class="ci ci-phone" aria-hidden="true"></i><a href="tel:+10000000000">+1 (000) 000-0000</a></li>
+                        <li><i class="ci ci-clock" aria-hidden="true"></i>24/7 Security Operations Center</li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <div class="top-social">
+                        <a href="#" aria-label="Facebook"><i class="ci ci-facebook" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="X"><i class="ci ci-x" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="ci ci-linkedin" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="ci ci-github" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header-area">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="index.html"><img class="brand-mark" src="https://freedomitinstitutions.com/wp-content/uploads/2023/11/fit-font-change-bg-logo-e1701181828197.png" alt="" width="350" height="120"><span class="brand-name"><span>F</span>IT</span></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <i class="ci ci-menu" aria-hidden="true"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link" href="index-2.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                        <li class="nav-item"><a class="nav-link" href="service-details.html">Services</a></li>
+                        <li class="nav-item"><a class="nav-link" href="blog-details.html">Blog</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+                        
+
+                       <!--  </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" data-bs-display="static" aria-expanded="false">About</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="about.html">About Us</a></li>
+                                <li><a class="dropdown-item" href="team.html">Our Team</a></li>
+                                <li><a class="dropdown-item" href="careers.html">Careers</a></li>
+                                <li><a class="dropdown-item" href="testimonials.html">Testimonials</a></li>
+                                <li><a class="dropdown-item" href="faq.html">FAQ</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" data-bs-display="static" aria-expanded="false">Services</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="services.html">All Services</a></li>
+                                <li><a class="dropdown-item" href="service-details.html">Service Details</a></li>
+                                <li><a class="dropdown-item" href="pricing.html">Pricing Plans</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><h6 class="dropdown-header">Case Studies</h6></li>
+                                <li><a class="dropdown-item" href="projects.html">Case Studies</a></li>
+                                <li><a class="dropdown-item" href="project-details.html">Case Study Details</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" data-bs-display="static" aria-expanded="false">Pages</a>
+                            <div class="dropdown-menu dropdown-menu-2col">
+                                <div class="dm-col">
+                                    <h6 class="dropdown-header">Blog</h6>
+                                    <a class="dropdown-item" href="blog.html">Blog Grid</a>
+                                    <a class="dropdown-item" href="blog-details.html">Blog Details</a>
+                                    <h6 class="dropdown-header">Utility</h6>
+                                    <a class="dropdown-item" href="coming-soon.html">Coming Soon</a>
+                                    <a class="dropdown-item" href="404.html">404 Error</a>
+                                </div>
+                                <div class="dm-col">
+                                    <h6 class="dropdown-header">Authentication</h6>
+                                    <a class="dropdown-item" href="login.html">Login</a>
+                                    <a class="dropdown-item" href="register.html">Register</a>
+                                    <a class="dropdown-item" href="forgot-password.html">Forgot Password</a>
+                                    <a class="dropdown-item" href="reset-password.html">Reset Password</a>
+                                    <a class="dropdown-item" href="two-factor.html">Two-Factor Auth</a>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li> -->
+                    </ul>
+                    <div class="header-actions">
+                        <button class="theme-toggle" aria-label="Switch to dark mode"><i class="ci ci-moon" aria-hidden="true"></i></button>
+                        <button class="search-toggle" aria-label="Open search"><i class="ci ci-search" aria-hidden="true"></i></button>
+                        <a href="contact.html" class="btn-sd btn-sd-primary header-cta">Free Audit <i class="ci ci-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+    <!-- Hero 2 -->
+    <section class="hero-area hero-two cyber-grid">
+        <div class="container">
+            <div class="hero-content">
+                <span class="badge-sd reveal"><span class="dot"></span>Managed IT &amp; Security Platform</span>
+                <h1 class="reveal delay-1">Smarter IT Solutions.<br><span class="text-gradient">Stronger Security.</span></h1>
+                <p class="reveal delay-2">One partner for your infrastructure, cloud, helpdesk and cyber defence, monitored from a single real-time dashboard.</p>
+                <div class="d-flex flex-wrap gap-3 justify-content-center reveal delay-3">
+                    <a href="contact.html" class="btn-sd btn-sd-primary">Start Free Trial <i class="ci ci-arrow-right" aria-hidden="true"></i></a>
+                    <a href="pricing.html" class="btn-sd btn-sd-outline">View Pricing</a>
+                </div>
+            </div>
+            <div class="dashboard-mock reveal reveal-zoom">
+                <div class="dm-dots"><span></span><span></span><span></span></div>
+                <div class="row g-3">
+                    <div class="col-md-3 col-6"><div class="dm-stat">Threats Blocked<strong>48,920</strong><span class="up"><i class="ci ci-trending-up" aria-hidden="true"></i> +12.4%</span></div></div>
+                    <div class="col-md-3 col-6"><div class="dm-stat">Uptime<strong>99.99%</strong><span class="up"><i class="ci ci-check" aria-hidden="true"></i> SLA met</span></div></div>
+                    <div class="col-md-3 col-6"><div class="dm-stat">Endpoints<strong>2,314</strong><span class="up"><i class="ci ci-shield" aria-hidden="true"></i> Protected</span></div></div>
+                    <div class="col-md-3 col-6"><div class="dm-stat">Open Tickets<strong>7</strong><span class="up"><i class="ci ci-clock" aria-hidden="true"></i> Avg 9 min</span></div></div>
+                    <div class="col-lg-7"><div class="dm-stat">Weekly Traffic Analysis<div class="dm-chart"><span class="b1"></span><span class="b2"></span><span class="b3"></span><span class="b4"></span><span class="b5"></span><span class="b6"></span><span class="b7"></span><span class="b8"></span><span class="b9"></span><span class="b10"></span><span class="b11"></span><span class="b12"></span></div></div></div>
+                    <div class="col-lg-5"><div class="dm-stat">Live Event Log
+                        <ul class="dm-log">
+                            <li><span class="ok">[OK]</span> Patch KB5031 deployed to 412 hosts</li>
+                            <li><span class="bad">[BLOCK]</span> Brute-force attempt from 45.x.x.x</li>
+                            <li><span class="warn">[WARN]</span> Unusual login: user j.doe, new device</li>
+                            <li><span class="ok">[OK]</span> Nightly backup verified (2.4 TB)</li>
+                            <li><span class="bad">[BLOCK]</span> Phishing URL quarantined</li>
+                        </ul>
+                    </div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Strip -->
+    <div class="brand-strip">
+        <div class="container">
+            <p class="text-center mb-4 fw-semibold">Trusted by 1,200+ security-first companies worldwide</p>
+            <div class="row g-4 align-items-center">
+                <div class="col-lg-2 col-md-4 col-6"><div class="brand-item"><i class="ci ci-box" aria-hidden="true"></i>Quantix</div></div>
+<div class="col-lg-2 col-md-4 col-6"><div class="brand-item"><i class="ci ci-zap" aria-hidden="true"></i>Voltra</div></div>
+<div class="col-lg-2 col-md-4 col-6"><div class="brand-item"><i class="ci ci-leaf" aria-hidden="true"></i>Greenly</div></div>
+<div class="col-lg-2 col-md-4 col-6"><div class="brand-item"><i class="ci ci-infinity" aria-hidden="true"></i>Loopix</div></div>
+<div class="col-lg-2 col-md-4 col-6"><div class="brand-item"><i class="ci ci-gem" aria-hidden="true"></i>Novacore</div></div>
+<div class="col-lg-2 col-md-4 col-6"><div class="brand-item"><i class="ci ci-rocket" aria-hidden="true"></i>Launchly</div></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- IT Services -->
+    <section class="section-padding bg-light-sd">
+        <div class="container">
+            <div class="section-title text-center reveal">
+                <span class="badge-sd"><span class="dot"></span>What We Do</span>
+                <h2>IT Services Built for Modern Businesses</h2>
+                <p>From the server room to the cloud, we keep your technology fast, reliable and secure.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card reveal delay-1">
+                        <span class="card-num">01</span>
+                        <div class="icon-box"><i class="ci ci-server" aria-hidden="true"></i></div>
+                        <h3><a href="service-details.html">Managed IT Services</a></h3>
+                        <p>Proactive monitoring, patching and helpdesk for your entire IT estate.</p>
+                        <a href="service-details.html" class="read-more">Learn More <i class="ci ci-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card reveal delay-2">
+                        <span class="card-num">02</span>
+                        <div class="icon-box"><i class="ci ci-cloud" aria-hidden="true"></i></div>
+                        <h3><a href="service-details.html">Cloud Migration</a></h3>
+                        <p>Move to AWS, Azure or GCP with zero downtime and optimised cost.</p>
+                        <a href="service-details.html" class="read-more">Learn More <i class="ci ci-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card reveal delay-3">
+                        <span class="card-num">03</span>
+                        <div class="icon-box"><i class="ci ci-code-xml" aria-hidden="true"></i></div>
+                        <h3><a href="service-details.html">Software Development</a></h3>
+                        <p>Secure-by-design web, mobile and API development.</p>
+                        <a href="service-details.html" class="read-more">Learn More <i class="ci ci-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card reveal delay-1">
+                        <span class="card-num">04</span>
+                        <div class="icon-box"><i class="ci ci-database" aria-hidden="true"></i></div>
+                        <h3><a href="service-details.html">Backup &amp; Recovery</a></h3>
+                        <p>Immutable backups and tested disaster recovery plans.</p>
+                        <a href="service-details.html" class="read-more">Learn More <i class="ci ci-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card reveal delay-2">
+                        <span class="card-num">05</span>
+                        <div class="icon-box"><i class="ci ci-headset" aria-hidden="true"></i></div>
+                        <h3><a href="service-details.html">24/7 IT Helpdesk</a></h3>
+                        <p>Friendly experts resolving tickets in minutes, not days.</p>
+                        <a href="service-details.html" class="read-more">Learn More <i class="ci ci-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card reveal delay-3">
+                        <span class="card-num">06</span>
+                        <div class="icon-box"><i class="ci ci-chart-line" aria-hidden="true"></i></div>
+                        <h3><a href="service-details.html">IT Consulting</a></h3>
+                        <p>Technology strategy and roadmaps that drive real ROI.</p>
+                        <a href="service-details.html" class="read-more">Learn More <i class="ci ci-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section-padding bg-dark-sd cyber-grid">
+        <div class="container">
+            <div class="section-title text-center reveal">
+                <span class="badge-sd"><span class="dot"></span>Why Choose Us</span>
+                <h2>Next-Generation Protection for a Borderless World</h2>
+                <p>Layered defences that adapt to evolving threats, so your teams can focus on growth.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card-dark reveal delay-1">
+                        <div class="icon-box"><i class="ci ci-bot" aria-hidden="true"></i></div>
+                        <h3 class="h4">AI Threat Detection</h3>
+                        <p class="mb-0">Machine learning models detect anomalies before they become breaches.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card-dark reveal delay-2">
+                        <div class="icon-box"><i class="ci ci-lock" aria-hidden="true"></i></div>
+                        <h3 class="h4">Zero Trust Architecture</h3>
+                        <p class="mb-0">Never trust, always verify. Every user, device and request is authenticated and continuously validated.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card-dark reveal delay-3">
+                        <div class="icon-box"><i class="ci ci-bug-off" aria-hidden="true"></i></div>
+                        <h3 class="h4">Vulnerability Management</h3>
+                        <p class="mb-0">Continuous scanning, smart prioritisation and automated patch orchestration across your stack.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card-dark reveal delay-4">
+                        <div class="icon-box"><i class="ci ci-key-round" aria-hidden="true"></i></div>
+                        <h3 class="h4">Identity & Access</h3>
+                        <p class="mb-0">MFA, SSO and privileged access management that keeps every account secure and users happy.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6">
+                    <div class="about-visual cyber-grid reveal reveal-left">
+                        <img src="assets/images/about-shield.png" alt="Shield protecting your network" class="about-img" loading="lazy">
+                        <div class="mini-card"><i class="ci ci-circle-check text-accent-sd me-2" aria-hidden="true"></i>ISO 27001 Certified</div>
+                        <div class="exp-badge"><strong><span data-count="15">0</span>+</strong>Years of Experience</div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="section-title reveal">
+                <span class="badge-sd"><span class="dot"></span>About Us</span>
+                <h2>We Build a <span class="text-gradient">Digital Fortress</span> Around Your Business</h2>
+                <p>From startups to Fortune 500 enterprises, Shieldra delivers proactive security, resilient infrastructure and peace of mind.</p>
+            </div>
+                    <ul class="check-list mb-4 reveal">
+                        <li>Certified experts: OSCP, CISSP, CEH &amp; CISM</li>
+                        <li>AI-driven threat intelligence &amp; detection</li>
+                        <li>Transparent reporting with executive dashboards</li>
+                        <li>Flexible engagement: project, retainer or fully managed</li>
+                    </ul>
+                    <div class="d-flex flex-wrap gap-3 reveal">
+                        <a href="about.html" class="btn-sd btn-sd-primary">Discover More <i class="ci ci-arrow-right" aria-hidden="true"></i></a>
+                        <a href="contact.html" class="btn-sd btn-sd-light"><i class="ci ci-phone" aria-hidden="true"></i> Talk to an Expert</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Counter -->
+    <section class="section-padding bg-light-sd">
+        <div class="container">
+            <div class="section-title text-center reveal">
+                <span class="badge-sd"><span class="dot"></span>Our Impact</span>
+                <h2>Numbers That Speak for Our Security</h2>
+                
+            </div>
+            <div class="counter-area reveal reveal-zoom">
+                <div class="row g-4">
+                    <div class="col-lg-3 col-sm-6">
+                        <div class="counter-box">
+                            <div class="count-num"><span data-count="1250">0</span>+</div>
+                            <p>Clients Protected</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-sm-6">
+                        <div class="counter-box">
+                            <div class="count-num"><span data-count="99.9">0</span>%</div>
+                            <p>Threat Detection Rate</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-sm-6">
+                        <div class="counter-box">
+                            <div class="count-num"><span data-count="15">0</span>min</div>
+                            <p>Avg. Response Time</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-sm-6">
+                        <div class="counter-box">
+                            <div class="count-num"><span data-count="320">0</span>+</div>
+                            <p>Certified Experts</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-title text-center reveal">
+                <span class="badge-sd"><span class="dot"></span>Pricing Plans</span>
+                <h2>Simple, Transparent Pricing</h2>
+                <p>Choose a plan that scales with your business. No hidden fees, cancel any time.</p>
+            </div>
+            <div class="text-center">
+                <div class="pricing-switch form-check form-switch ps-0">
+                    <label for="pricingSwitch">Monthly</label>
+                    <input class="form-check-input ms-0" type="checkbox" role="switch" id="pricingSwitch">
+                    <label for="pricingSwitch">Yearly</label>
+                    <span class="save">Save 17%</span>
+                </div>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-4 col-md-6">
+                    <div class="pricing-card reveal delay-1">
+                        
+                        <h3 class="h4">Starter</h3>
+                        <p class="mb-0">Small teams getting started</p>
+                        <div class="price">$<span data-monthly="49" data-yearly="490">49</span><small class="price-period">/month</small></div>
+                        <hr>
+                        <ul class="check-list mb-4">
+                            <li>Vulnerability scanning</li><li>Endpoint protection (25 devices)</li><li>Monthly security report</li><li>Email support</li><li class="disabled">24/7 SOC monitoring</li><li class="disabled">Incident response</li>
+                        </ul>
+                        <a href="contact.html" class="btn-sd btn-sd-dark w-100 justify-content-center">Get Started <i class="ci ci-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="pricing-card featured reveal delay-2">
+                        <span class="popular">Most Popular</span>
+                        <h3 class="h4">Business</h3>
+                        <p class="mb-0">Growing companies</p>
+                        <div class="price">$<span data-monthly="149" data-yearly="1490">149</span><small class="price-period">/month</small></div>
+                        <hr>
+                        <ul class="check-list mb-4">
+                            <li>Everything in Starter</li><li>Endpoint protection (150 devices)</li><li>24/7 SOC monitoring</li><li>Quarterly penetration test</li><li>Priority support</li><li class="disabled">Dedicated CISO</li>
+                        </ul>
+                        <a href="contact.html" class="btn-sd btn-sd-primary w-100 justify-content-center">Get Started <i class="ci ci-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="pricing-card reveal delay-3">
+                        
+                        <h3 class="h4">Enterprise</h3>
+                        <p class="mb-0">Large organisations</p>
+                        <div class="price">$<span data-monthly="399" data-yearly="3990">399</span><small class="price-period">/month</small></div>
+                        <hr>
+                        <ul class="check-list mb-4">
+                            <li>Everything in Business</li><li>Unlimited devices</li><li>Incident response retainer</li><li>Compliance management</li><li>Dedicated virtual CISO</li><li>Custom SLA</li>
+                        </ul>
+                        <a href="contact.html" class="btn-sd btn-sd-dark w-100 justify-content-center">Get Started <i class="ci ci-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section-padding bg-light-sd">
+        <div class="container">
+            <div class="section-title text-center reveal">
+                <span class="badge-sd"><span class="dot"></span>Testimonials</span>
+                <h2>What Our Clients Say About Us</h2>
+                
+            </div>
+            <div id="testiSlider" class="carousel slide testimonial-slider reveal" data-bs-ride="carousel" data-bs-interval="6000">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row g-4">
+                            <div class="col-md-6"><div class="testimonial-card">
+                            <i class="ci ci-quote quote-icon" aria-hidden="true"></i>
+                            <div class="stars"><i class="ci ci-star-fill" aria-hidden="true"></i><i class="ci ci-star-fill" aria-hidden="true"></i><i class="ci ci-star-fill" aria-hidden="true"></i><i class="ci ci-star-fill" aria-hidden="true"></i><i class="ci ci-star-fill" aria-hidden="true"></i></div>
+                            <p>&ldquo;Shieldra found critical flaws our previous vendor missed for two years. Their report was clear and the remediation support was outstanding.&rdquo;</p>
+                            <div class="author">
+                                <div class="ava av-1">MJ</div>
+                                <div><h3 class="h6">Michael Johnson</h3><span>CTO, Quantix</span></div>
+                            </div>
+                        </div></div>
+                            <div class="col-md-6"><div class="testimonial-card">
+                            <i class="ci ci-quote quote-icon" aria-hidden="true"></i>
+                            <div class="stars"><i class="ci ci-star-fill" aria-hidden="true"></i><i class="ci ci-star-fill" aria-hidden="true"></i><i class="ci ci-star-fill" aria-hidden="true"></i><i class="ci ci-star-fill" aria-hidden="true"></i><i class="ci ci-star-fill" aria-hidden="true"></i></div>
+                            <p>&ldquo;Their 24/7 SOC stopped a ransomware attempt at 3 AM on a Sunday. We didn't lose a single file. Worth every penny.&rdquo;</p>
+                            <div class="author">
+                                <div class="ava av-2">SW</div>
+                                <div><h3 class="h6">Sophie Walker</h3><span>IT Director, Voltra</span></div>
+                            </div>
+                        </div></div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row g-4">
+                            <div class="col-md-6"><div class="testimonial-card">
+                            <i class="ci ci-quote quote-icon" aria-hidden="true"></i>
+                            <div class="stars"><i class="ci ci-star-fill" aria-hidden="true"></i><i class="ci ci-star-fill" aria-hidden="true"></i><i class="ci ci-star-fill" aria-hidden="true"></i><i class="ci ci-star-fill" aria-hidden="true"></i><i class="ci ci-star-fill" aria-hidden="true"></i></div>
+                            <p>&ldquo;We passed our SOC 2 Type II audit on the first attempt thanks to their compliance team. Professional and responsive.&rdquo;</p>
+                            <div class="author">
+                                <div class="ava av-3">RK</div>
+                                <div><h3 class="h6">Rahul Kapoor</h3><span>CEO, Greenly</span></div>
+                            </div>
+                        </div></div>
+                            <div class="col-md-6"><div class="testimonial-card">
+                            <i class="ci ci-quote quote-icon" aria-hidden="true"></i>
+                            <div class="stars"><i class="ci ci-star-fill" aria-hidden="true"></i><i class="ci ci-star-fill" aria-hidden="true"></i><i class="ci ci-star-fill" aria-hidden="true"></i><i class="ci ci-star-fill" aria-hidden="true"></i><i class="ci ci-star-fill" aria-hidden="true"></i></div>
+                            <p>&ldquo;The cloud posture review saved us from a major misconfiguration in our AWS environment. Highly recommended.&rdquo;</p>
+                            <div class="author">
+                                <div class="ava av-4">LB</div>
+                                <div><h3 class="h6">Laura Bennett</h3><span>CISO, Novacore</span></div>
+                            </div>
+                        </div></div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row g-4">
+                            <div class="col-md-6"><div class="testimonial-card">
+                            <i class="ci ci-quote quote-icon" aria-hidden="true"></i>
+                            <div class="stars"><i class="ci ci-star-fill" aria-hidden="true"></i><i class="ci ci-star-fill" aria-hidden="true"></i><i class="ci ci-star-fill" aria-hidden="true"></i><i class="ci ci-star-fill" aria-hidden="true"></i><i class="ci ci-star-fill" aria-hidden="true"></i></div>
+                            <p>&ldquo;Migration to zero trust felt impossible until Shieldra broke it into phases. Smooth rollout, happy users.&rdquo;</p>
+                            <div class="author">
+                                <div class="ava av-1">TH</div>
+                                <div><h3 class="h6">Tom Harris</h3><span>Ops Lead, Loopix</span></div>
+                            </div>
+                        </div></div>
+                            <div class="col-md-6"><div class="testimonial-card">
+                            <i class="ci ci-quote quote-icon" aria-hidden="true"></i>
+                            <div class="stars"><i class="ci ci-star-fill" aria-hidden="true"></i><i class="ci ci-star-fill" aria-hidden="true"></i><i class="ci ci-star-fill" aria-hidden="true"></i><i class="ci ci-star-fill" aria-hidden="true"></i><i class="ci ci-star-fill" aria-hidden="true"></i></div>
+                            <p>&ldquo;As a startup we needed enterprise security without the enterprise budget. Their Starter plan is perfect.&rdquo;</p>
+                            <div class="author">
+                                <div class="ava av-2">AN</div>
+                                <div><h3 class="h6">Aisha Noor</h3><span>Founder, Launchly</span></div>
+                            </div>
+                        </div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-indicators"><button type="button" data-bs-target="#testiSlider" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button><button type="button" data-bs-target="#testiSlider" data-bs-slide-to="1" aria-label="Slide 2"></button><button type="button" data-bs-target="#testiSlider" data-bs-slide-to="2" aria-label="Slide 3"></button></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-title text-center reveal">
+                <span class="badge-sd"><span class="dot"></span>Latest Insights</span>
+                <h2>News &amp; Articles From Our Experts</h2>
+                
+            </div>
+            <div class="row g-4">
+                <!-- Card images: 1200x800px (3:2). Any size works - images are cropped to fit with object-fit. -->
+                <div class="col-lg-4 col-md-6">
+                    <article class="blog-card reveal delay-1">
+                        <a href="blog-details.html" class="card-img"><img src="assets/images/blog/blog-1.jpg" alt="10 Zero Trust Myths Your Team Still Believes" width="1200" height="800" loading="lazy"><span class="date-badge">Oct 01</span></a>
+                        <div class="blog-body">
+                            <div class="blog-meta"><span><i class="ci ci-user" aria-hidden="true"></i>Admin</span><span><i class="ci ci-folder" aria-hidden="true"></i>Security</span></div>
+                            <h3 class="h4"><a href="blog-details.html">10 Zero Trust Myths Your Team Still Believes</a></h3>
+                            <p>Practical, expert insights to strengthen your organisation's defences and stay ahead of attackers.</p>
+                            <a href="blog-details.html" class="read-more">Read More <i class="ci ci-arrow-right" aria-hidden="true"></i></a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <article class="blog-card reveal delay-2">
+                        <a href="blog-details.html" class="card-img"><img src="assets/images/blog/blog-2.jpg" alt="Inside a Modern Ransomware Attack Chain" width="1200" height="800" loading="lazy"><span class="date-badge">Sep 24</span></a>
+                        <div class="blog-body">
+                            <div class="blog-meta"><span><i class="ci ci-user" aria-hidden="true"></i>Admin</span><span><i class="ci ci-folder" aria-hidden="true"></i>Threats</span></div>
+                            <h3 class="h4"><a href="blog-details.html">Inside a Modern Ransomware Attack Chain</a></h3>
+                            <p>Practical, expert insights to strengthen your organisation's defences and stay ahead of attackers.</p>
+                            <a href="blog-details.html" class="read-more">Read More <i class="ci ci-arrow-right" aria-hidden="true"></i></a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <article class="blog-card reveal delay-3">
+                        <a href="blog-details.html" class="card-img"><img src="assets/images/blog/blog-3.jpg" alt="Hardening Kubernetes Clusters in Production" width="1200" height="800" loading="lazy"><span class="date-badge">Sep 18</span></a>
+                        <div class="blog-body">
+                            <div class="blog-meta"><span><i class="ci ci-user" aria-hidden="true"></i>Admin</span><span><i class="ci ci-folder" aria-hidden="true"></i>Cloud</span></div>
+                            <h3 class="h4"><a href="blog-details.html">Hardening Kubernetes Clusters in Production</a></h3>
+                            <p>Practical, expert insights to strengthen your organisation's defences and stay ahead of attackers.</p>
+                            <a href="blog-details.html" class="read-more">Read More <i class="ci ci-arrow-right" aria-hidden="true"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section-padding bg-light-sd">
+        <div class="container">
+            <div class="cta-box reveal reveal-zoom">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-7">
+                        <h2>Is Your Business Really Secure? Get a Free Security Audit Today.</h2>
+                        <p class="mb-0">Our experts will assess your exposure and deliver a prioritised action plan in 48 hours.</p>
+                    </div>
+                    <div class="col-lg-5 text-lg-end">
+                        <a href="contact.html" class="btn-sd btn-sd-primary">Book Free Audit <i class="ci ci-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-area">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-4 col-md-6">
+                    <a class="navbar-brand" href="index.html"><img class="brand-mark" src="assets/images/logo/logo-mark.svg" alt="" width="42" height="42"><span class="brand-name">Shield<span>ra</span></span></a>
+                    <p>Enterprise-grade cyber security and managed IT services. We protect your data, people and infrastructure around the clock.</p>
+                    <ul class="footer-social">
+                        <li><a href="#" aria-label="Facebook"><i class="ci ci-facebook" aria-hidden="true"></i></a></li>
+                        <li><a href="#" aria-label="X"><i class="ci ci-x" aria-hidden="true"></i></a></li>
+                        <li><a href="#" aria-label="LinkedIn"><i class="ci ci-linkedin" aria-hidden="true"></i></a></li>
+                        <li><a href="#" aria-label="YouTube"><i class="ci ci-youtube" aria-hidden="true"></i></a></li>
+                        <li><a href="#" aria-label="GitHub"><i class="ci ci-github" aria-hidden="true"></i></a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h3 class="h5">Company</h3>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="team.html">Our Team</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="blog.html">News &amp; Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h3 class="h5">Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="service-details.html">Penetration Testing</a></li>
+                        <li><a href="service-details.html">Managed SOC / SIEM</a></li>
+                        <li><a href="service-details.html">Cloud Security</a></li>
+                        <li><a href="service-details.html">Network Protection</a></li>
+                        <li><a href="service-details.html">Incident Response</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h3 class="h5">Get In Touch</h3>
+                    <ul class="footer-contact">
+                        <li><i class="ci ci-map-pin" aria-hidden="true"></i><span>123 Secure Avenue, Suite 400<br>Your City, Country</span></li>
+                        <li><i class="ci ci-phone" aria-hidden="true"></i><a href="tel:+10000000000">+1 (000) 000-0000</a></li>
+                        <li><i class="ci ci-mail" aria-hidden="true"></i><a href="mailto:support@example.com">support@example.com</a></li>
+                    </ul>
+                    <form class="newsletter-form needs-validation mt-3" novalidate data-success="Subscribed! Watch your inbox.">
+                        <input type="email" placeholder="Your email" aria-label="Email" required>
+                        <button type="submit" class="btn-sd btn-sd-primary" aria-label="Subscribe"><i class="ci ci-send" aria-hidden="true"></i></button>
+                    </form>
+                    <div class="form-feedback"></div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">&copy; <span class="current-year">2026</span> Shieldra. All Rights Reserved.</div>
+                    <div class="col-lg-6">
+                        <div class="bottom-links">
+                            <a href="#">Privacy Policy</a><a href="#">Terms of Service</a><a href="faq.html">Support</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Style Switcher (demo: Light/Dark & LTR/RTL). Remove this block if not needed. -->
+    <div class="style-switcher">
+        <div class="switcher-panel">
+            <h4 class="h6">Color Mode</h4>
+            <div class="switcher-group">
+                <button type="button" data-set-theme="light"><i class="ci ci-sun" aria-hidden="true"></i> Light</button>
+                <button type="button" data-set-theme="dark"><i class="ci ci-moon" aria-hidden="true"></i> Dark</button>
+            </div>
+            <h4 class="h6">Direction</h4>
+            <div class="switcher-group">
+                <button type="button" data-set-dir="ltr">LTR</button>
+                <button type="button" data-set-dir="rtl">RTL</button>
+            </div>
+        </div>
+        <button type="button" class="switcher-toggle" aria-label="Open style switcher" aria-expanded="false"><i class="ci ci-settings" aria-hidden="true"></i></button>
+    </div>
+
+    <!-- Back To Top -->
+    <button class="back-to-top" aria-label="Back to top"><i class="ci ci-arrow-up" aria-hidden="true"></i></button>
+
+    <!-- Vendor JS -->
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <!-- Template Main JS -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+
+</html>
